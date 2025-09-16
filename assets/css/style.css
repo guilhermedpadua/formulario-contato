@@ -80,7 +80,8 @@ form {
 
 .field input:focus~label,
 .field textarea:focus~label,
-.field input:not(:placeholder-shown)~label {
+.field input:not(:placeholder-shown)~label,
+.field textarea:not(:placeholder-shown) ~ label {
     transform: translateY(-13px);
     opacity: 1;
     color: #87CEEB;
@@ -94,7 +95,7 @@ form {
 }
 
 .field select {
-    color: #888;
+    color: #888 !important;
     -webkit-appearance: none;
     -moz-appearance: none;
     appearance: none;
@@ -130,13 +131,13 @@ form {
 }
 
 .submit-field button:hover {
-    background-color: #095acc;
+    background-color: #005fa3;
 }
 
 
 @media (max-width: 600px) {
     .container {
-        padding: 20%;
+        padding: 20px;
     }
 
     .row {

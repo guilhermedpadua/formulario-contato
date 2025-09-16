@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de Contato</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <main class="container">
+        <h1>Peça seu orçamento agora mesmo!</h1>
+
+        <form id="contactForm">
+            <div class="fields-wrapper">
+                <div class="row">
+                    <div class="field">
+                        <input type="text" id="name" name="name" placeholder="">
+                        <label for="name">Nome</label>
+                    </div>
+
+                    <div class="field">
+                        <input type="email" id="email" name="email" placeholder="">
+                        <label for="email">E-mail</label>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="field">
+                        <input type="tel" id="phone" name="phone" inputmode="numeric" placeholder="">
+                        <label for="phone">Telefone</label>
+                    </div>
+
+                    <div class="field">
+                        <select id="service" name="service">
+                            <option value="" selected hidden>Escolha o serviço que deseja</option>
+                            <option value="servico1">Serviço 1</option>
+                            <option value="servico2">Serviço 2</option>
+                            <option value="servico3">Serviço 3</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="field">
+                    <textarea id="message" name="message" rows="5" placeholder=""></textarea>
+                    <label for="message">Mensagem</label>
+                </div>
+            </div>
+
+            <div class="submit-field">
+                <button type="submit">Enviar</button>
+            </div>
+            
+        </form>
+    </main>
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>

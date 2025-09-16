@@ -1,4 +1,19 @@
-document.getElementById("contactForm").addEventListener("submit", function(e) {
+const select = document.getElementById("service");
+
+function updateSelectColor() {
+    if (select.value === "") {
+        select.style.color = "#888"
+;
+    } else {
+        select.style.color = "#111";
+    }
+}
+
+select.addEventListener("change", updateSelectColor);
+
+updateSelectColor();
+
+document.getElementById("contactForm").addEventListener("submit", function (e) {
     e.preventDefault();
 
     let isValid = true;
@@ -12,7 +27,7 @@ document.getElementById("contactForm").addEventListener("submit", function(e) {
             } else {
                 field.style.border = "1px solid #ccc";
             }
-        } else { 
+        } else {
             if (!field.value.trim()) {
                 field.style.border = "1px solid red";
                 isValid = false;
@@ -29,4 +44,8 @@ document.getElementById("contactForm").addEventListener("submit", function(e) {
 
     alert("Formulário enviado com sucesso!");
     this.reset();
+    updateSelectColor();
+
 });
+
+
